@@ -9,6 +9,11 @@
   <b>🚀 Chơi ngay: <a href="https://lunamaris.vercel.app">lunamaris.vercel.app</a></b>
 </p>
 
+<p align="center">
+  🏅 <b>Honorable Mention, Open Track</b> · NASA International Space Apps Challenge 2026, Hanoi (Nov 14–15)<br/>
+  <sub>Team entry: NASA-1-LUNAMARIS</sub>
+</p>
+
 > Bài dự thi **NASA International Space Apps Challenge 2026** (điểm thi Hà Nội), đề bài *Abandoned but not Forgotten: Storytelling about NASA's Discarded Equipment on the Moon and Mars*.
 
 ---
